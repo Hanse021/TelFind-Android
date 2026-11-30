@@ -1,0 +1,30 @@
+TELFIND ANDROID - ADMIN CRUD UPDATE
+
+Cara memasang update:
+1. Tutup Android Studio (disarankan agar file tidak sedang terkunci).
+2. Ekstrak isi ZIP ini ke folder proyek yang sudah ada:
+   C:\Users\gante\Documents\MK 4\TelFind-Android
+3. Jika Windows bertanya apakah file lama perlu diganti, pilih Replace/Yes.
+4. Buka lagi folder TelFind-Android di Android Studio.
+5. Jalankan File > Sync Project with Gradle Files.
+6. Jalankan Build > Make Project.
+
+File yang diperbarui:
+- app/src/main/java/com/hanse021/telfind/MainActivity.kt
+- app/src/main/java/com/hanse021/telfind/data/TelFindApi.kt
+- app/build.gradle.kts (compileSdk 37)
+- gradle/prepare-gradle.ps1 (perbaikan UTF-8 tanpa BOM)
+- README.md
+
+Fitur admin yang ditambahkan:
+- CRUD kategori barang.
+- CRUD lokasi sekolah.
+- CRUD lokasi penyimpanan.
+- Ubah role pengguna (student/admin).
+- Aktifkan/nonaktifkan akun pengguna.
+
+Catatan:
+- Backend Express lama harus tetap berjalan pada port 4000 untuk memakai fungsi CRUD.
+- Backend lama sudah memiliki endpoint CRUD kategori/lokasi/penyimpanan.
+- API backend lama belum menyediakan create/delete akun; pengelolaan akun di Android mencakup lihat dan update role/status.
+- ZIP ini berisi file update saja, bukan keseluruhan proyek. Jangan menghapus folder proyek sebelumnya.
